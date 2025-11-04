@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://kit.fontawesome.com/7af074d5b8.js" crossorigin="anonymous"></script>
+    <title>Document</title>
+</head>
+
+<body >
+
+    <nav class="relative">
+
+        <div class="flex justify-around sticky top-0 left-0  py-6 shadow-lg shadow-yellow-400  ">
+        <h1  class="font-bold text-xl">Portfolio</h1>
+        <div >
+
+          <div class="sm:hidden md:block">
+            <ul class="flex gap-6 font-semibold ">
+                <li class="cursor-pointer hover:text-yellow-400 hover:border-b-2 hover:border-yellow-500">About</li>
+                <li class="cursor-pointer hover:text-yellow-400 hover:border-b-2 hover:border-yellow-500">Experience</li>
+                <li class="cursor-pointer hover:text-yellow-400 hover:border-b-2 hover:border-yellow-500">Projects</li>
+                <li class="cursor-pointer hover:text-yellow-400 hover:border-b-2 hover:border-yellow-500">Contact</li>
+               
+            </ul>
+          </div>
+
+            <div >
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 cursor-pointer openbtn sm:block md:hidden">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </div>
+
+        </div>
+        
+
+        <div class="absolute top-0 left-0 w-full h-screen bg-yellow-400 hidden" id="popnavbar">
+            <div class="flex justify-end">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 closebtn cursor-pointer">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+                  
+            </div>
+
+                <div class="flex justify-center items-center h-screen ">
+                <ul class="font-semibold text-center flex flex-col gap-6">
+                    <li class="cursor-pointer hover:text-white hover:border-b-2 hover:border-white">About</li>
+                    <li class="cursor-pointer hover:text-white hover:border-b-2 hover:border-white">Experience</li>
+                    <li class="cursor-pointer hover:text-white hover:border-b-2 hover:border-white">Projects</li>
+                    <li class="cursor-pointer hover:text-white hover:border-b-2 hover:border-white">Contact</li>
+                </ul>
+            </div>
+          
+              
+                </div>
+            </div>
+            </nav>
+        
+        <div class="  flex sm:flex-col md:flex-row justify-center items-center md:mt-32 sm:mt-10 ">
+        <div >
+            <img class="w-[300px] h-[300px] rounded-full object-cover sm:mt-[4.5rem] md:mt-0 " src="img2.jpg" alt="">
+        </div>
+        <div class="w-1/5 h-1/2  flex flex-col justify-center items-center gap-2 sm:w-2/5 lg:w-1/5 sm:h-1/3 lg:h-1/2">
+            <h1 class="text-sm">Hello,i'm</h1>
+            <h1 class="text-2xl font-bold">Ubaid Ur Rehman</h1>
+            <h1 class="text-lg font-semibold">Fronted Developer</h1>
+            <div class="my-2">
+                <button class="px-4 py-1 text-sm text-white font-semibold rounded-full border bg-yellow-400 border-transparent active:bg-yellow-600">Developed CV</button>
+                <button class="px-4 py-1 text-sm text-black font-semibold rounded-full border border-black hover:text-white hover:bg-yellow-400 hover:border-transparent active:bg-yellow-600 ">Contact Info</button>
+            </div>
+            <div>
+            <a href=""><i class="fa-brands fa-github rounded-full"></i></a>
+            <a href="" ><i class="fa-brands fa-linkedin "></i></a>
+        </div>
+        </div>
+        </div>
+
+        <div class="sm:mt-10 md:mt-28" >
+
+            <div class="text-center sm:mt-4 sm:mb-14">
+                <h1 class="text-xs">Get to Know more</h1>
+                <h1 class="text-4xl font-bold text-yellow-400 pt-2">About Me</h1>
+            </div>
+
+            <div class="flex h-full justify-center gap-10 lg:gap-10 md:gap-6  items-center sm:flex-col md:flex-row">
+
+                <div >
+                    <img class="w-[350px] h-[300px] lg:w-[350px] lg:h-[300px] md:w-[250px] md:h-[200px] object-cover rounded-3xl" src="img3.jpg" alt="">
+                </div>
+
+                <div class="w-2/4 lg:w-2/4 md:w-[400px] ">
+                    <div class="flex gap-10 lg:gap-10 md:gap-4 sm:flex-col md:flex-row  ">
+                        <div class="flex gap-1 flex-col justify-center items-center rounded-3xl py-4 lg:py-4 px-28 lg:px-28 border-2 border-yellow-400 md:px-11 md:py-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+                            </svg>                              
+                            <h1 class="font-extrabold">Experience</h1>
+                            <h1 class="text-xs">2+ year</h1>
+                            <h1>Front End </h1>
+                        </div>
+                        <div class="flex gap-1 flex-col justify-center rounded-3xl items-center py-4 lg:py-4 px-32 lg:px-28 border-2 border-yellow-400 md:px-11 md:py-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" />
+                            </svg>                                                   
+                            <h1 class="font-extrabold">Education</h1>
+                            <h1 >BS SE</h1>
+                            <h1>Matriculation</h1>
+                        </div>
+                    </div>
+                    <p class="pt-8 lg:pt-8 w-full lg:w-full sm:w-full sm:text-center md:text-left md:pt-2 ">
+                        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquam porro ducimus soluta omnis aspernatur quibusdam eligendi quos vero nisi. Corporis qui, sed exercitationem maxime omnis expedita? Ea explicabo itaque iure?
+                    </p>
+
+                </div>
+            </div>
+        </div>
+        
+
+        <div class=" mt-16  ">
+            <div class="text-center pt-6">
+                <h1 class="text-xs">Explore My</h1>
+                <h1 class="text-4xl font-bold text-yellow-400 pt-2">Experience</h1>
+            </div>
+            <div class="flex justify-center items-center gap-10 mt-16 sm:flex-col md:flex-row ">
+                <div class="w-1/4 lg:w-1/4 sm:w-2/4 md:w-1/3 py-4 px-6 lg:px-6 md:px-2 border-2 border-yellow-400 rounded-3xl">
+                    <div class="text-center">
+                        <h1 class="text-2xl font-bold">Fronted Developer</h1>
+                    </div>
+                    <div class="flex flex-wrap justify-between gap-4 mt-6 ">
+                        <div class="flex gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="#facc15" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <h1 class="font-bold">HTML <br> <span class="font-light">Experienced</span></h1>
+                        </div>
+                        <div class="flex gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="#facc15" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <h1 class="font-bold">CSS <br><span  class="font-light">Experienced</span></h1>
+                        </div>
+                        <div class="flex gap-3">
+                             <svg xmlns="http://www.w3.org/2000/svg" fill="#facc15" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                             </svg>
+                             <h1 class="font-bold">SASS <br><span  class="font-light">Experienced</span></h1>
+                        </div>
+                        <div class="flex gap-3">
+                                 <svg xmlns="http://www.w3.org/2000/svg" fill="#facc15" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                     <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                 </svg>
+                                 <h1 class="font-bold">Javascript <br><span class="font-light">Experienced</span></h1>
+                        </div>
+                        <div class="flex gap-3">
+                                     <svg xmlns="http://www.w3.org/2000/svg" fill="#facc15" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                         <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                     </svg>
+                                     <h1 class="font-bold">Typescript <br><span class="font-light">Experienced</span></h1>
+                        </div>
+                        <div class="flex gap-3">
+                                         <svg xmlns="http://www.w3.org/2000/svg" fill="#facc15" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                             <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                         </svg>
+                                         <h1 class="font-bold">Material UI <br><span class="font-light">Experienced</span></h1>
+                         </div>
+                    </div>
+               
+                </div>
+                <div class=" w-1/4 lg:w-1/4   sm:w-2/4 md:w-1/3 h-[268px] py-4 px-6 lg:px-6 md:px-2 border-2 border-yellow-400 rounded-3xl">
+                    <div class="text-center">
+                        <h1 class="text-2xl font-bold">Backened Developer</h1>
+                    </div>
+                    <div class="flex flex-wrap justify-between gap-4 mt-6">
+                        <div class="flex gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="#facc15"  stroke-width="1.5" stroke="currentColor" class="w-6 h-6 ">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <h1 class="font-bold">Node Js <br> <span class="font-light">Experienced</span></h1>
+                        </div>
+                        <div class="flex gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="#facc15" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <h1 class="font-bold">Git <br><span class="font-light">Experienced</span></h1>
+                        </div>
+                        <div class="flex gap-3">
+                             <svg xmlns="http://www.w3.org/2000/svg" fill="#facc15" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                             </svg>
+                             <h1 class="font-bold">MySQL <br><span class="font-light">Experienced</span></h1>
+                        </div>
+                        <div class="flex gap-3">
+                                 <svg xmlns="http://www.w3.org/2000/svg" fill="#facc15" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                     <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                 </svg>
+                                 <h1 class="font-bold">Express Js <br><span class="font-light">Experienced</span></h1>
+                        </div>
+                       
+                    </div>
+               
+                </div>
+            </div>
+
+        </div>
+
+        <div class=" mt-10  ">
+            <div class="text-center pt-6">
+                <h1 class="text-xs">Explore My Recent</h1>
+                <h1 class="text-4xl font-bold text-yellow-400 pt-2">Projects</h1>
+            </div>
+
+            <div class="h-2/3 flex justify-center  items-center mt-6 gap-8  sm:flex-col sm:mt-10 md:flex-row md:flex-wrap">
+                <div class="w-1/5 lg:w-1/5 sm:w-2/4 md:w-1/3  flex justify-center items-center flex-col gap-3 lg:gap-3 sm:gap-2 py-4 lg:py-4 px-10 lg:px-10 sm:px-4 rounded-3xl border-2 border-yellow-400">
+                    <img class="rounded-3xl " src="img1.jpg" alt="">
+                    <h1 class="font-bold text-xl">Project One</h1>
+                    <div>
+                        <button class="px-4 py-1 text-sm text-white font-semibold rounded-full border bg-yellow-400 border-transparent active:bg-yellow-600">Github </button>
+                        <button class="px-4 py-1 text-sm text-black font-semibold rounded-full border border-black hover:text-white hover:bg-yellow-400 hover:border-transparent active:bg-yellow-600 ">Review </button>        
+                    </div>
+                </div>
+                <div class="w-1/5 lg:w-1/5 sm:w-2/4 md:w-1/3  flex justify-center items-center flex-col gap-3 lg:gap-3 sm:gap-2 py-4 lg:py-4  px-10 lg:px-10 sm:px-4 rounded-3xl border-2 border-yellow-400">
+                    <img class="rounded-3xl" src="img1.jpg" alt="">
+                    <h1 class="font-bold text-xl">Project Two</h1>
+                    <div>
+                        <button class="px-4 py-1 text-sm text-white font-semibold rounded-full border bg-yellow-400 border-transparent active:bg-yellow-600">Github </button>
+                        <button class="px-4 py-1 text-sm text-black font-semibold rounded-full border border-black hover:text-white hover:bg-yellow-400 hover:border-transparent active:bg-yellow-600 ">Review </button>        
+                    </div>
+                </div>
+                <div class="w-1/5 lg:w-1/5 sm:w-2/4 md:w-1/3  flex justify-center items-center flex-col gap-3 lg:gap-3 sm:gap-2 py-4 lg:py-4  px-10 lg:px-10 sm:px-4 rounded-3xl border-2 border-yellow-400">
+                    <img class="rounded-3xl" src="img1.jpg" alt="">
+                    <h1 class="font-bold text-xl">Project Three</h1>
+                    <div>
+                        <button class="px-4 py-1 text-sm text-white font-semibold rounded-full border bg-yellow-400 border-transparent active:bg-yellow-600">Github </button>
+                        <button class="px-4 py-1 text-sm text-black font-semibold rounded-full border border-black hover:text-white hover:bg-yellow-400 hover:border-transparent active:bg-yellow-600 ">Review </button>        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-10 ">
+            <div class="text-center pt-6">
+                <h1 class="text-xs">Get in touch</h1>
+                <h1 class="text-4xl font-bold text-yellow-400 pt-2">Contact Me</h1>
+            </div>
+
+            <div class="flex justify-center items-center my-20  ">
+                <div class="flex justify-around items-center gap-6 hover:bg-yellow-400 w-2/5 md:w-4/6 lg:w-2/5 sm:w-3/4 p-5 rounded-full border-2 border-black hover:border-none">
+                    <div class="flex justify-center items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" />
+                        </svg>
+                        <h1>ubaidurrehman78611@gmail.com</h1>
+                    </div>
+                    <div  class="flex justify-center items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" />
+                        </svg>
+                        <h1>Linkedin</h1>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-center items-center">
+                <ul class="font-semibold text-center flex gap-6">
+                    <li class="cursor-pointer  ">About</li>
+                    <li class="cursor-pointer ">Experience</li>
+                    <li class="cursor-pointer ">Projects</li>
+                    <li class="cursor-pointer">Contact</li>
+                </ul>
+            </div>
+
+            <div>
+                <p class="text-center my-5 text-sm">
+                   <i> Copyright@2023UbaidUrRehman.AllRightsReserved</i>
+                </p>
+            </div>
+        </div>
+
+<script src="index.js"></script>
+</body>
+</html>
